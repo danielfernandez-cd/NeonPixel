@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeonPixel — Tienda de Videojuegos</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ── NAV ── -->
+    <nav>
+      <a class="logo" href="#inicio">NEON<span>PIXEL</span></a>
+      <ul>
+        <li><a href="#categorias">Categorías</a></li>
+        <li><a href="#juegos">Juegos</a></li>
+        <li><a href="#consolas">Consolas</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+      </ul>
+      <a class="nav-btn" href="#newsletter">Suscribirse</a>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="inicio">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="hero-badge">🎮 Nueva temporada 2026</span>
+          <h1>
+            El universo gamer<br />
+            <span class="cyan">empieza</span> <span class="pink">aquí</span>
+          </h1>
+          <p class="hero-desc">
+            Explorá miles de títulos, las últimas consolas y accesorios premium.
+            Envío a todo el país. Pagá en cuotas sin interés.
+          </p>
+          <div class="btn-group">
+            <a class="btn-primary" href="#juegos">Ver catálogo</a>
+            <a class="btn-secondary" href="#promo">Ofertas del día</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=800&auto=format&fit=crop"
+            alt="Setup gamer profesional"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CATEGORÍAS ── -->
+    <section id="categorias">
+      <p class="section-label">Explorar</p>
+      <h2 class="section-title">Categorías</h2>
+      <p class="section-sub">
+        Desde acción pura hasta mundos abiertos que no terminan. Encontrá tu
+        género favorito.
+      </p>
+      <div class="cat-grid">
+        <div class="cat-card">
+          <span class="cat-icon">⚔️</span>
+          <h3>Acción RPG</h3>
+        </div>
+        <div class="cat-card">
+          <span class="cat-icon">🏎️</span>
+          <h3>Carreras</h3>
+        </div>
+        <div class="cat-card">
+          <span class="cat-icon">🧩</span>
+          <h3>Puzzle</h3>
+        </div>
+        <div class="cat-card">
+          <span class="cat-icon">🔫</span>
+          <h3>Shooter</h3>
+        </div>
+        <div class="cat-card">
+          <span class="cat-icon">⚽</span>
+          <h3>Deportes</h3>
+        </div>
+        <div class="cat-card">
+          <span class="cat-icon">🌍</span>
+          <h3>Mundo Abierto</h3>
+        </div>
+        <div class="cat-card">
+          <span class="cat-icon">🧟</span>
+          <h3>Survival Horror</h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── JUEGOS DESTACADOS ── -->
+    <section id="juegos">
+      <p class="section-label">Catálogo</p>
+      <h2 class="section-title">Juegos Destacados</h2>
+      <p class="section-sub">
+        Los títulos más buscados y mejor valorados por nuestra comunidad.
+      </p>
+      <div class="games-grid">
+        <article class="game-card">
+          <img
+            class="game-img"
+            src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600&auto=format&fit=crop"
+            alt="Juego de aventura épica"
+          />
+          <div class="game-info">
+            <p class="game-genre">Mundo Abierto · RPG</p>
+            <h3 class="game-title">Shadow of Eternity</h3>
+            <p class="game-stars">★★★★★</p>
+            <div class="game-footer">
+              <div>
+                <span class="game-price old">$12.999</span>
+                <span class="game-price"
+                  >$8.999 <span class="badge-oferta">−30%</span></span
+                >
+              </div>
+              <button class="add-btn">+ Carrito</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img
+            class="game-img"
+            src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&auto=format&fit=crop"
+            alt="Shooter multijugador"
+          />
+          <div class="game-info">
+            <p class="game-genre">Shooter · Online</p>
+            <h3 class="game-title">NeonStrike Online</h3>
+            <p class="game-stars">★★★★☆</p>
+            <div class="game-footer">
+              <span class="game-price">$6.499</span>
+              <button class="add-btn">+ Carrito</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img
+            class="game-img"
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&auto=format&fit=crop"
+            alt="Juego de carreras futurista"
+          />
+          <div class="game-info">
+            <p class="game-genre">Carreras · Simulación</p>
+            <h3 class="game-title">Hyper Circuit X</h3>
+            <p class="game-stars">★★★★★</p>
+            <div class="game-footer">
+              <span class="game-price">$9.299</span>
+              <button class="add-btn">+ Carrito</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <img
+            class="game-img"
+            src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&auto=format&fit=crop"
+            alt="Juego de estrategia"
+          />
+          <div class="game-info">
+            <p class="game-genre">Estrategia · Indie</p>
+            <h3 class="game-title">Pixel Kingdom</h3>
+            <p class="game-stars">★★★★☆</p>
+            <div class="game-footer">
+              <div>
+                <span class="game-price old">$4.999</span>
+                <span class="game-price"
+                  >$2.999 <span class="badge-oferta">−40%</span></span
+                >
+              </div>
+              <button class="add-btn">+ Carrito</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── BANNER PROMO ── -->
+    <section id="promo">
+      <div class="promo-inner">
+        <p class="section-label">Tiempo limitado</p>
+        <h2 class="section-title">
+          Cyber Semana<br /><span style="color: var(--accent2)"
+            >Hasta 60% OFF</span
+          >
+        </h2>
+        <p class="section-sub" style="margin: 0 auto 0; text-align: center">
+          Los mejores juegos del año con descuentos increíbles. ¡No te lo
+          pierdas!
+        </p>
+        <div class="promo-countdown">
+          <div class="countdown-box">
+            <span class="countdown-num" id="dias">02</span>
+            <span class="countdown-lbl">Días</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="horas">14</span>
+            <span class="countdown-lbl">Horas</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="mins">37</span>
+            <span class="countdown-lbl">Minutos</span>
+          </div>
+          <div class="countdown-box">
+            <span class="countdown-num" id="segs">00</span>
+            <span class="countdown-lbl">Segundos</span>
+          </div>
+        </div>
+        <a class="btn-primary" href="#juegos" style="display: inline-block"
+          >Ver todas las ofertas</a
+        >
+      </div>
+    </section>
+
+    <!-- ── CONSOLAS ── -->
+    <section id="consolas">
+      <p class="section-label">Hardware</p>
+      <h2 class="section-title">Consolas</h2>
+      <p class="section-sub">
+        La mejor tecnología para que cada partida sea una experiencia sin igual.
+      </p>
+      <div class="consolas-grid">
+        <article class="consola-card">
+          <img
+            class="consola-img"
+            src="https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=600&auto=format&fit=crop"
+            alt="PlayStation 5"
+          />
+          <div class="consola-body">
+            <p class="consola-brand">Sony</p>
+            <h3 class="consola-name">PlayStation 5</h3>
+            <p class="consola-desc">
+              4K a 120fps, SSD ultrarrápido y haptic feedback en el DualSense.
+              La nueva generación en toda su potencia.
+            </p>
+            <div class="consola-footer">
+              <span class="consola-price">$749.999</span>
+              <button class="add-btn">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="consola-card">
+          <img
+            class="consola-img"
+            src="https://images.unsplash.com/photo-1621259182978-fbf93132d53d?w=600&auto=format&fit=crop"
+            alt="Xbox Series X"
+          />
+          <div class="consola-body">
+            <p class="consola-brand">Microsoft</p>
+            <h3 class="consola-name">Xbox Series X</h3>
+            <p class="consola-desc">
+              El dispositivo de juego más potente de Xbox. Con Game Pass
+              Ultimate tenés acceso a cientos de juegos.
+            </p>
+            <div class="consola-footer">
+              <span class="consola-price">$699.999</span>
+              <button class="add-btn">Comprar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="consola-card">
+          <img
+            class="consola-img"
+            src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&auto=format&fit=crop"
+            alt="PC Gaming"
+          />
+          <div class="consola-body">
+            <p class="consola-brand">PC Gaming</p>
+            <h3 class="consola-name">Gaming PC Pro</h3>
+            <p class="consola-desc">
+              RTX 4070, i9 de 13ª gen y 32GB RAM. Armada para rendir al máximo
+              en cualquier título.
+            </p>
+            <div class="consola-footer">
+              <span class="consola-price">$2.199.999</span>
+              <button class="add-btn">Comprar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── RESEÑAS ── -->
+    <section id="resenas">
+      <p class="section-label">Comunidad</p>
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <p class="section-sub">
+        Miles de gamers ya compraron con nosotros. Estas son sus experiencias.
+      </p>
+      <div class="resenas-grid">
+        <article class="resena-card">
+          <div class="resena-stars">★★★★★</div>
+          <p class="resena-text">
+            "Compré el PS5 y llegó en menos de 24 horas. El packaging impecable
+            y el precio fue el mejor que encontré. Definitivamente vuelvo."
+          </p>
+          <div class="resena-user">
+            <img
+              class="avatar"
+              src="https://i.pravatar.cc/100?img=12"
+              alt="Avatar de Martín"
+            />
+            <div>
+              <p class="resena-name">Martín Sosa</p>
+              <p class="resena-handle">@martinsosa_gamer</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="resena-card">
+          <div class="resena-stars">★★★★★</div>
+          <p class="resena-text">
+            "Las cuotas sin interés hicieron que pueda armar mi setup completo.
+            Atención al cliente excelente, respondieron mis dudas al instante."
+          </p>
+          <div class="resena-user">
+            <img
+              class="avatar"
+              src="https://i.pravatar.cc/100?img=47"
+              alt="Avatar de Valentina"
+            />
+            <div>
+              <p class="resena-name">Valentina Cruz</p>
+              <p class="resena-handle">@valcruz_plays</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="resena-card">
+          <div class="resena-stars">★★★★☆</div>
+          <p class="resena-text">
+            "Enorme variedad de títulos. Encontré juegos que en otras tiendas ni
+            aparecen. Los descuentos de la Cyber Semana fueron una locura."
+          </p>
+          <div class="resena-user">
+            <img
+              class="avatar"
+              src="https://i.pravatar.cc/100?img=33"
+              alt="Avatar de Lucas"
+            />
+            <div>
+              <p class="resena-name">Lucas Ferreyra</p>
+              <p class="resena-handle">@lucasfrr</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ── NEWSLETTER ── -->
+    <section id="newsletter">
+      <div class="newsletter-inner">
+        <p class="section-label">Comunidad</p>
+        <h2 class="section-title">
+          Suscribite y<br />ganás <span style="color: var(--accent)">$500</span>
+        </h2>
+        <p class="section-sub" style="margin: 0 auto; text-align: center">
+          Suscribite a nuestro newsletter y recibí un cupón de $500 en tu
+          primera compra, más acceso anticipado a las mejores ofertas.
+        </p>
+        <div class="input-row">
+          <input type="email" placeholder="tu@email.com" />
+          <button type="button">Suscribirse</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="#inicio">NEON<span>PIXEL</span></a>
+          <p>
+            Tu destino gamer en Argentina. Juegos, consolas y accesorios con la
+            mejor atención y los mejores precios.
+          </p>
+          <div class="social-row">
+            <a class="social-link" href="#" aria-label="Instagram">📸</a>
+            <a class="social-link" href="#" aria-label="Twitter/X">🐦</a>
+            <a class="social-link" href="#" aria-label="Discord">💬</a>
+            <a class="social-link" href="#" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="#">Novedades</a></li>
+            <li><a href="#">Ofertas</a></li>
+            <li><a href="#">Más vendidos</a></li>
+            <li><a href="#">Pre-venta</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Ayuda</h4>
+          <ul>
+            <li><a href="#">Cómo comprar</a></li>
+            <li><a href="#">Envíos</a></li>
+            <li><a href="#">Devoluciones</a></li>
+            <li><a href="#">Garantía</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Términos de uso</a></li>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 NeonPixel. Todos los derechos reservados.</span>
+        <span>Hecho con ❤️ para la comunidad gamer argentina</span>
+      </div>
+    </footer>
+
+    <!-- ── COUNTDOWN SCRIPT ── -->
+    <script>
+      (function () {
+        const end = new Date();
+        end.setHours(
+          end.getHours() + 62,
+          end.getMinutes() + 37,
+          end.getSeconds(),
+        );
+        function pad(n) {
+          return String(n).padStart(2, "0");
+        }
+        function tick() {
+          const diff = end - new Date();
+          if (diff <= 0) return;
+          const d = Math.floor(diff / 86400000);
+          const h = Math.floor((diff % 86400000) / 3600000);
+          const m = Math.floor((diff % 3600000) / 60000);
+          const s = Math.floor((diff % 60000) / 1000);
+          document.getElementById("dias").textContent = pad(d);
+          document.getElementById("horas").textContent = pad(h);
+          document.getElementById("mins").textContent = pad(m);
+          document.getElementById("segs").textContent = pad(s);
+        }
+        tick();
+        setInterval(tick, 1000);
+      })();
+    </script>
+  </body>
+</html>
